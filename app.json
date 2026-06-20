@@ -14,10 +14,16 @@
         "backgroundColor": "#f5f2eb",
         "foregroundImage": "./assets/icon.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.renceee.morrowapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "77679200-4b75-4648-aeec-8a555a9df653"
+      }
     }
   }
 }
